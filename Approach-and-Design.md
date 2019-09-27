@@ -1,4 +1,4 @@
 ## Approach and Design
 
 ## Resources
-https://angular.io/resources
+https://angular.io/docs
