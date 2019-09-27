@@ -11,13 +11,15 @@ Although it is never the case in the real world, for simplicity, I made the assu
 ## Resources
 
 (1)[Angular Documentation](https://angular.io/docs)
+
 Used to understand HTTP requests for API calls between frontend and backend, as well as for implemented data storage in memory.
 
 (2)[Angular Testing Documentation and Guide](https://angular.io/guide/testing)
+
 Used to understand testing in Angular.
 
-
 (3) [Angular Testing](https://codecraft.tv/courses/angular/unit-testing/angular-test-bed/)
-Used as a guide to write spec tests in Angular.
 
 (4) [Angular Testing - Stack Overflow](https://stackoverflow.com/questions/37990993/property-subscribe-does-not-exist-on-type-void-angular-2-asp-net-core)
+
+Used as a guide to write spec tests in Angular.
