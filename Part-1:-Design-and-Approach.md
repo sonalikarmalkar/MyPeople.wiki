@@ -20,4 +20,4 @@ Used to understand testing in Angular.
 (3) [Angular Testing](https://codecraft.tv/courses/angular/unit-testing/angular-test-bed/)
 Used as a guide to write spec tests in Angular.
 
-(4) [Angular Testing - Stack Overflow] (https://stackoverflow.com/questions/37990993/property-subscribe-does-not-exist-on-type-void-angular-2-asp-net-core)
+(4) [Angular Testing Stack Overflow] (https://stackoverflow.com/questions/37990993/property-subscribe-does-not-exist-on-type-void-angular-2-asp-net-core)
