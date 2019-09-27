@@ -1,4 +1,5 @@
 ## Approach and Design
 
 ## Resources
-https://angular.io/docs
+[Angular Documentation](https://angular.io/docs)
+[Angular Testing Documentation and Guide](https://angular.io/guide/testing)
